@@ -1,0 +1,27 @@
+{
+    "dumper": "mysqlsh Ver 8.0.46 for Win64 on x86_64 - for MySQL 8.0.46 (MySQL Community Server (GPL))",
+    "version": "2.0.1",
+    "origin": "dumpSchemas",
+    "schemas": [
+        "universite_dev"
+    ],
+    "basenames": {
+        "universite_dev": "universite_dev"
+    },
+    "defaultCharacterSet": "utf8mb4",
+    "tzUtc": true,
+    "bytesPerChunk": 64000000,
+    "user": "root",
+    "hostname": "DESKTOP-2MBD9H2",
+    "server": "DESKTOP-2MBD9H2",
+    "serverVersion": "8.0.46",
+    "binlogFile": "DESKTOP-2MBD9H2-bin.000083",
+    "binlogPosition": 24194,
+    "gtidExecuted": "",
+    "gtidExecutedInconsistent": false,
+    "consistent": true,
+    "partialRevokes": false,
+    "compatibilityOptions": [],
+    "capabilities": [],
+    "begin": "2026-12-26 08:58:01"
+}
